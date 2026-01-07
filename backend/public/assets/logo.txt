@@ -1,0 +1,6 @@
+# Logo Asset
+This is a placeholder for the app logo.
+In production, replace this with an actual PNG image file.
+The image should be 60x60 pixels for the splash screen.
+
+For now, the app uses a colored circle with "CF" initials.
